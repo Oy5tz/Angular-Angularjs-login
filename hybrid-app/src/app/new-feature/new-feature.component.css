@@ -1,0 +1,52 @@
+.new-feature-page { max-width: 720px; margin: 40px auto; padding: 0 20px; }
+.feature-header { margin-bottom: 28px; }
+.framework-badge {
+  display: inline-block; padding: 4px 12px; border-radius: 20px;
+  font-size: 11px; font-weight: 700; letter-spacing: 0.5px;
+  margin-bottom: 12px; text-transform: uppercase;
+}
+.framework-badge.angular { background: #e8f0fe; color: #1a73e8; border: 1px solid #c5d8fc; }
+h2 { font-size: 28px; margin: 0 0 8px; color: #1f497d; }
+.feature-subtitle { color: #555; font-size: 14px; line-height: 1.6; }
+.user-info {
+  display: flex; align-items: center; gap: 14px;
+  background: #fff; border: 1px solid #e0e0e0;
+  border-radius: 10px; padding: 16px 20px; margin-bottom: 28px;
+}
+.user-avatar {
+  width: 42px; height: 42px;
+  background: linear-gradient(135deg, #1a73e8, #0d47a1);
+  color: #fff; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; font-weight: 700; flex-shrink: 0;
+}
+.user-name { font-size: 15px; font-weight: 600; color: #222; }
+.user-role { font-size: 12px; color: #888; margin-top: 2px; }
+.migration-status {
+  background: #f8f9ff; border: 1px solid #dde3f5;
+  border-radius: 10px; padding: 20px 24px; margin-bottom: 28px;
+}
+.migration-status h3 { margin: 0 0 16px; font-size: 16px; color: #333; }
+.progress-items { display: flex; flex-direction: column; gap: 12px; }
+.progress-item { display: flex; align-items: flex-start; gap: 12px; }
+.check {
+  width: 24px; height: 24px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700; flex-shrink: 0; margin-top: 2px;
+}
+.progress-item.done .check { background: #e8f5e9; color: #2e7d32; }
+.progress-item.in-progress .check { background: #fff3e0; color: #e65100; }
+.progress-item div { display: flex; flex-direction: column; }
+.progress-item strong { font-size: 14px; color: #222; }
+.progress-item span { font-size: 12px; color: #666; margin-top: 2px; }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-secondary {
+  padding: 10px 20px; background: #f0f4ff; color: #1a73e8;
+  border: 1px solid #c5d8fc; border-radius: 8px;
+  font-size: 14px; font-weight: 600; text-decoration: none;
+}
+.btn-logout {
+  padding: 10px 20px; background: #fff0f0; color: #c00;
+  border: 1px solid #ffcccc; border-radius: 8px;
+  font-size: 14px; font-weight: 600; cursor: pointer;
+}

@@ -1,0 +1,64 @@
+<div class="new-feature-page">
+  <div class="feature-header">
+    <div class="framework-badge angular">Pure Angular Component</div>
+    <h2>New Feature</h2>
+    <p class="feature-subtitle">
+      This page is a <strong>pure Angular component</strong> — no AngularJS involved.
+      It represents where your app is headed after migration is complete.
+    </p>
+  </div>
+
+  <div class="user-info" *ngIf="userService.getUser() as user">
+    <span class="user-avatar">{{ user.username[0].toUpperCase() }}</span>
+    <div>
+      <div class="user-name">{{ user.username }}</div>
+      <div class="user-role">{{ user.role }}</div>
+    </div>
+  </div>
+
+  <div class="migration-status">
+    <h3>Migration Progress</h3>
+    <div class="progress-items">
+      <div class="progress-item done">
+        <span class="check">✓</span>
+        <div>
+          <strong>AuthService</strong>
+          <span>Angular singleton, shared with AngularJS via downgrade</span>
+        </div>
+      </div>
+      <div class="progress-item done">
+        <span class="check">✓</span>
+        <div>
+          <strong>UserService</strong>
+          <span>Angular singleton, downgraded for legacy use</span>
+        </div>
+      </div>
+      <div class="progress-item done">
+        <span class="check">✓</span>
+        <div>
+          <strong>Login page</strong>
+          <span>100% Angular component</span>
+        </div>
+      </div>
+      <div class="progress-item in-progress">
+        <span class="check">⟳</span>
+        <div>
+          <strong>Dashboard</strong>
+          <span>AngularJS controller inside Angular wrapper</span>
+        </div>
+      </div>
+      <div class="progress-item done">
+        <span class="check">✓</span>
+        <div>
+          <strong>New Feature</strong>
+          <span>100% Angular — this page!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="actions">
+    <a routerLink="/dashboard" class="btn-secondary">← Back to Dashboard</a>
+    <button class="btn-logout" (click)="logout()">Log Out</button>
+  </div>
+</div>

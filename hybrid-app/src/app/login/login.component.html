@@ -1,0 +1,27 @@
+<div class="login-page">
+  <div class="login-card">
+    <div class="login-header">
+      <div class="logo">⚡</div>
+      <h1>Angular ↔ AngularJS</h1>
+      <p class="subtitle">Hybrid Migration Demo</p>
+    </div>
+    <div class="framework-badge angular">Angular Component</div>
+    <div class="form-group">
+      <label for="username">Username</label>
+      <input id="username" type="text" [(ngModel)]="username"
+             placeholder="Any username" autocomplete="username"/>
+    </div>
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input id="password" type="password" [(ngModel)]="password"
+             placeholder="Any password" autocomplete="current-password"/>
+    </div>
+    <div class="error-msg" *ngIf="error">{{ error }}</div>
+    <button class="btn-login" (click)="onSubmit()">Log In</button>
+    <div class="token-note">
+      <strong>Demo note:</strong> Login stores a <em>simulated token</em> in
+      <code>sessionStorage</code>. Both Angular and AngularJS read it via the
+      shared <code>AuthService</code>.
+    </div>
+  </div>
+</div>

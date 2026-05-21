@@ -1,0 +1,50 @@
+<div class="dashboard-page">
+  <div ng-controller="DashboardController">
+    <div class="dash-header">
+      <div class="framework-badge angularjs">AngularJS Controller (Legacy)</div>
+      <h2>Dashboard</h2>
+      <p class="dash-subtitle">
+        This view is rendered by an <strong>AngularJS controller</strong> downgraded into Angular.
+        It receives <code>AuthService</code> and <code>UserService</code> via
+        <code>downgradeInjectable()</code>.
+      </p>
+    </div>
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="info-icon">👤</div>
+        <div class="info-label">Logged in as</div>
+        <div class="info-value">{{ user.username }}</div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">🎭</div>
+        <div class="info-label">Role</div>
+        <div class="info-value">{{ user.role }}</div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">🔐</div>
+        <div class="info-label">Auth Status</div>
+        <div class="info-value" ng-class="{'status-ok': isLoggedIn}">
+          {{ isLoggedIn ? 'Authenticated' : 'Not authenticated' }}
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">📦</div>
+        <div class="info-label">Token Type</div>
+        <div class="info-value">Simulated token</div>
+      </div>
+    </div>
+    <div class="architecture-box">
+      <h3>🏗 How this page works</h3>
+      <ul>
+        <li><strong>Angular Router</strong> navigates to <code>/dashboard</code>.</li>
+        <li><strong>Angular</strong> renders <code>DashboardWrapperComponent</code>.</li>
+        <li>Inside the template, <code>ng-controller="DashboardController"</code> activates the AngularJS controller.</li>
+        <li><code>AuthService</code> and <code>UserService</code> are Angular singletons, downgraded via <code>downgradeInjectable()</code>.</li>
+      </ul>
+    </div>
+    <div class="actions">
+      <a href="/new-feature" class="btn-secondary">Go to New Feature (Pure Angular) →</a>
+      <a href="/login" class="btn-logout" ng-click="logout()">Log Out</a>
+    </div>
+  </div>
+</div>
